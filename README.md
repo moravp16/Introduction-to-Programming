@@ -25,3 +25,6 @@ python app.py
 ```
 
 3. Zadejte své jméno a potvrďte klávesou Enter.
+
+
+Při prázdném jménu se program zeptá znovu.
