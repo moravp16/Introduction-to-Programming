@@ -15,7 +15,7 @@
 1. [Analýza výstupů programu (profiling)](topics/11-program-profiling/README.md)
 1. [Sdílené proměnné a komunikace mezi částmi programu](topics/12-shared-variables-and-communication/README.md)
 
-## Spuštění programu
+## Spuštění programů
 
 1. Otevřete terminál ve složce projektu.
 2. Spusťte příkaz:
