@@ -1,15 +1,11 @@
-# Zeptám se uživatele na jméno
-name = input("Zadej své jméno: ")
-
-# Uživatel si vybere styl pozdravu
-style = input("Vyber pozdrav (1 = neformální, 2 = formální): ")
-
-# Podle volby sestavím pozdrav
-if style == "2":
-    greeting = f"Dobrý den, {name}."
+# app.py – validace jména spojená s výběrem stylu z části 3
+name = input("Jak se jmenuješ? ")
+if name == "":                          # prázdné jméno program odmítne
+    print("Jméno nesmí být prázdné.")
+    exit()
+style = input("Formální pozdrav? (a/n) ")
+if style == "a":
+    greeting = "Dobrý den, " + name + "."
 else:
-    # Pro 1 i jakýkoli jiný vstup použiju neformální pozdrav
-    greeting = f"Čau, {name}!"
-
-# Vypíšu pozdrav
+    greeting = "Čau, " + name + "!"
 print(greeting)
