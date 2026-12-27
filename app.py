@@ -1,8 +1,9 @@
 # app.py – validace jména spojená s výběrem stylu z části 3
 name = input("Jak se jmenuješ? ")
-if name == "":                          # prázdné jméno program odmítne
-    print("Chyba: jméno nesmí být prázdné.")
-    exit()
+while name == "":
+    name = input("Jak se jmenuješ? ")
+    if name == "":
+        print("Chyba: jméno nesmí být prázdné.")
 style = input("Formální pozdrav? (a/n) ")
 if style == "a":
     greeting = "Dobrý den, " + name + "."
